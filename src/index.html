@@ -7,7 +7,17 @@
     <link rel="stylesheet" href="./css/style.css" />
   </head>
   <body>
-    <h2>hell</h2>
-    <script type="module" src="./index.js"></script>
+    <form class="search-form" id="country-search-form">
+      <input
+        type="text"
+        name="country"
+        placeholder="Enter country name..."
+        class="search-form__input"
+      />
+      <button type="submit" class="search-form__button">Search</button>
+    </form>
+
+    <div class="countries__content" id="countries-content"></div>
+    <script type="module" src="./js/index.js"></script>
   </body>
 </html>

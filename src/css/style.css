@@ -1,0 +1,70 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #fff;
+  margin: 0;
+  padding: 0;
+}
+.country-card {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px 30px;
+}
+.country-card__title {
+  text-align: center;
+  font-size: 48px;
+  font-weight: 700;
+  margin-bottom: 40px;
+}
+.country-card__content {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+}
+.country-card__info {
+  font-size: 22px;
+}
+.country-card__info p {
+  margin-bottom: 20px;
+}
+.country-card__info ul {
+  list-style: disc;
+  padding-left: 25px;
+  margin-top: 10px;
+}
+.country-card__info li {
+  margin-bottom: 12px;
+}
+.country-card__flag img {
+  width: 320px;
+  border-radius: 2px;
+}
+.search-form {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin: 40px auto;
+  max-width: 400px;
+}
+.search-form__input {
+  flex: 1;
+  padding: 10px 15px;
+  font-size: 16px;
+  border: 2px solid #ccc;
+  border-radius: 8px;
+}
+.search-form__input:focus {
+  border-color: #0077ff;
+  outline: none;
+}
+.search-form__button {
+  padding: 10px 20px;
+  font-size: 16px;
+  background: #0077ff;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.search-form__button:hover {
+  background: #005fcc;
+}

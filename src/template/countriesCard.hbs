@@ -1,0 +1,31 @@
+{{#each countries}}
+  <article class="country-card" data-country-id="{{id}}">
+    <h1 class="country-card__title">{{name}}</h1>
+
+    <div class="country-card__content">
+      <div class="country-card__info">
+        <p class="country-card__text">
+          <span class="country-card__label">Capital:</span>
+          {{capital}}
+        </p>
+
+        <p class="country-card__text">
+          <span class="country-card__label">Population:</span>
+          {{population}}
+        </p>
+
+        <div class="country-card__languages">
+          <p class="country-card__label">Languages:</p>
+          <ul class="country-card__list">
+            {{#each languages}}
+              <li>{{this}}</li>
+            {{/each}}
+          </ul>
+        </div>
+      </div>
+      <div class="country-card__flag">
+        <img src="{{flag}}" alt="Flag of {{name}}" />
+      </div>
+    </div>
+  </article>
+{{/each}}
